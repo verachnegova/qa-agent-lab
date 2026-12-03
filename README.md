@@ -1,2 +1,2 @@
 # qa-agent-lab
-AI agents project
+AI agent for QA: requirements analysis and test case generation
