@@ -9,6 +9,7 @@
 import os
 
 import anthropic
+from anthropic.types import MessageParam, UserMessageParam
 from dotenv import load_dotenv
 
 
@@ -20,9 +21,10 @@ def ask_model(text: str) -> str:
         raise ValueError("ANTHROPIC_API_KEY is not set in .env")
 
     client = anthropic.Anthropic(api_key=api_key)
+    messages: list[MessageParam] = [UserMessageParam(role="user", content=text)]
     message = client.messages.create(
         model="claude-haiku-5-5",
         max_tokens=1000,
-        messages=[{"role": "user", "content": text}],
+        messages=messages,
     )
     return message.content[0].text
