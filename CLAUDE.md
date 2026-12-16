@@ -65,5 +65,5 @@ qa-agent-lab/
 
 ## Current stage
 
-Week 1. Done: repository, .venv, .gitignore, read_requirement in reader.py (reads a text file, raises on missing or empty file). 
-        Next: personal API key in .env, first model call in agent.py.
+Week 1-2. Done: repository, .venv, read_requirement (reader.py), ask_model (agent.py, first model call works). 
+Next: prompt file prompts/analyze_v1.md, send prompt plus requirement to the model, then JSON output.
