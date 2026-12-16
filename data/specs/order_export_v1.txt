@@ -1,0 +1,12 @@
+Order export to CSV
+
+1. A user can export orders to a CSV file from the Orders page by clicking the "Export" button.
+2. The export includes orders with the status "Completed" or "Shipped".
+3. Each exported row contains: order ID, customer name, order date, status, total amount.
+4. The user can filter the export by status and by date range. The date range is optional.
+5. The date range is entered in the format YYYY-MM-DD.
+6. The export file is generated in the background. When it is ready, the user receives an email with a download link.
+7. The download link is valid for 24 hours.
+8. One export can contain no more than 10,000 orders.
+9. Users can export orders for any period without restrictions.
+10. The export file name contains the export date.
